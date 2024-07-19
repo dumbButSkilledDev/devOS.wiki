@@ -1,6 +1,6 @@
 # Bootloader
 ## Bootloader modes
-When multiboot support comes out, grub or any multiboot compatible bootloader can load the kernel. (efi/legacy). <br>
+Multiboot is out (interupts need to be fixed for multiboot mode tho). <br>
 Currently only legacy mode is supported. <br>
 I want to develop a efi mode, but I would have to switch to 64bit. <br>
 If I make 64bit work (I probably will), there will be 2 stages to the kernel. stage 1 being longinit, stage 2 being kernel with userspace.
