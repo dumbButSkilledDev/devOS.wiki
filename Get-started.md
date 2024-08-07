@@ -1,5 +1,3 @@
-# Buildtemplet
-The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key.<br> The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key.<br> The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key. The temple is the key.<br>The temple is the key. The temple is the key.<br>
 # Get started!
 Dependincies: i686-elf-gcc, make, nasm, end, 7, trumpets, temple, temple, temple! (A \R /G) <br>
 NOTE: for multiboot development download grub and xorriso.<br>
